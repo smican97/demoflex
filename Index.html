@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Meliflex | Integración Mercado Libre</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffe259, #ffa751);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            color: #ff9900;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .welcome {
+            font-size: 22px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.5;
+        }
+
+        .btn-ml {
+            background: #3483fa;
+            color: #fff;
+            border: none;
+            padding: 14px 20px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-ml:hover {
+            background: #2968c8;
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo">Meliflex</div>
+        <div class="subtitle">Centraliza tus ventas</div>
+
+        <div class="welcome">Bienvenido 👋</div>
+
+        <p class="description">
+            Conecta tu cuenta de Mercado Libre y gestiona todas tus ventas,
+            pagos y envíos desde un solo lugar.
+        </p>
+
+        <!-- En el futuro este link apuntará al OAuth de Mercado Libre -->
+        <button class="btn-ml" onclick="conectarMercadoLibre()">
+            🔗 Conectar con Mercado Libre
+        </button>
+
+        <div class="footer">
+            © 2026 Meliflex · Integración oficial
+        </div>
+    </div>
+
+    <script>
+        function conectarMercadoLibre() {
+            alert("Aquí irá la integración OAuth con Mercado Libre 🚀");
+            // window.location.href = "https://auth.mercadolibre.com.co/authorization?...";
+        }
+    </script>
+
+</body>
+</html>
